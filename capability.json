@@ -1,0 +1,32 @@
+{
+  "id": "minicart",
+  "widget": "minicart",
+  "description": "Allow shoppers to review their shopping cart, inspect selected product options, request item removal and proceed to checkout without leaving the current page to review their basket.",
+  "useCases": [
+    "Display the number of items in the shopping cart when the cart is not empty.",
+    "Allow shoppers to open and close the shopping cart from the current page.",
+    "Display the products supplied by the host website's shopping cart.",
+    "Display each product's name, thumbnail, quantity and unit price.",
+    "Display the selected product options when provided by the host website.",
+    "Calculate and display the subtotal using the quantities and unit prices supplied by the host website.",
+    "Format product prices and the subtotal using the configured currency and locale.",
+    "Allow shoppers to request the removal of an individual product from their shopping cart.",
+    "Refresh the shopping cart contents when the host website signals a cart change.",
+    "Inform shoppers when their shopping cart is empty.",
+    "Allow shoppers to proceed to checkout when their shopping cart contains products.",
+    "Apply the configured primary and secondary colours to the cart controls."
+  ],
+  "signals": {
+    "consumes": [
+      "cart:changed"
+    ],
+    "emits": [
+      "widget:removeItem"
+    ]
+  },
+  "runtime": {
+    "rendering": [
+      "client"
+    ]
+  }
+}
